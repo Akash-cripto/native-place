@@ -1,0 +1,120 @@
+*{
+    font-family:Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html{
+    font-size:20px;
+}
+
+head{
+    /* somthing */
+
+}
+body{
+    background-color:gray;
+    background-position: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+header{
+    width:100%;
+    height:auto;
+    padding:10px;
+    margin: auto;
+    background-color:rgb(41, 41, 41);
+    
+}
+h1{
+    text-align:left;
+    font-size: 2rem;
+    color:orangered;
+    
+    
+}
+a{
+    text-decoration: none;
+    color:white;
+}
+ul{
+    display:flex;
+    justify-content: right;
+    gap:5%
+    
+}
+li{
+    list-style: none;
+}
+nav
+{
+    width:100%;
+    height:auto;
+    padding:10px;
+    margin: auto;  
+}
+
+nav a:hover
+{
+    color: orangered;    
+}
+
+.box{
+    height: 30%;
+    width: 30%;
+    background-color: rgba(255, 255, 255, 0.486);
+    padding: 1%;
+    border-radius: 10%;
+    border: 1px solid black;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.39);
+    backdrop-filter: blur(20px);
+    
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    border-radius: 10%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+img:hover
+{
+    transform:translateY(-10px);
+}
+
+.Gallery-box{
+    display:flex;
+    justify-self: center;
+    text-align: center;
+    justify-content: space-around;
+}
+
+.Gallery-box{
+    text-align: center;
+}
+
+
+@media(max-width: 900px){
+
+    .contact-container{
+        flex-direction: column;
+        padding: 30px;
+    }
+
+    .contact-info h2{
+        font-size: 32px;
+    }
+}
+
+
+footer
+{
+    height:10vh ;
+    width: auto;
+    background-color:rgb(41, 41, 41);
+    display:flex;
+    justify-content: center;
+    color:white;  
+}
